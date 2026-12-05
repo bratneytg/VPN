@@ -12,3 +12,7 @@ app/build/
 *.aab
 *.jks
 *.keystore
+.env
+.env.*
+local.properties
+secrets.properties
